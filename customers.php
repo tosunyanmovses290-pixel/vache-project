@@ -1,0 +1,4 @@
+<?php
+require_once __DIR__ . '/includes/functions.php'; require_login(); $pageTitle = 'Հաճախորդներ'; require_once __DIR__ . '/includes/header.php'; ?>
+<div class="layout-admin"><?php require __DIR__ . '/includes/admin_sidebar.php'; ?><section class="grid"><div class="section-title"><div><h2>Հաճախորդներ</h2><p>Հաճախորդների ծախսեր և կրկնվող պատվերներ։</p></div></div><div class="card"><div class="table-wrap"><table><thead><tr><th>Անուն</th><th>Հեռախոս</th><th>Էլ. փոստ</th><th>Պատվերներ</th><th>Ընդհանուր ծախս</th></tr></thead><tbody><?php foreach (customers_list() as $customer): ?><tr><td><?= e($customer['full_name']) ?></td><td><?= e($customer['phone']) ?></td><td><?= e($customer['email']) ?></td><td><?= (int)$customer['orders_count'] ?></td><td><?= e(format_money((float)$customer['spent_total'])) ?></td></tr><?php endforeach; ?></tbody></table></div></div></section></div>
+<?php require_once __DIR__ . '/includes/footer.php'; ?>

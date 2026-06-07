@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronos Nexus | Luxury Timepieces</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --bg-dark: #050505;
+            --neon-cyan: #00f2ff;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+        body { background-color: var(--bg-dark); color: #ffffff; font-family: 'Inter', sans-serif; }
+        .glass-morphism {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+        }
+        .text-neon { color: var(--neon-cyan); text-shadow: 0 0 10px rgba(0, 242, 255, 0.5); }
+    </style>
+</head>
+<body class="p-0 m-0">
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black z-0"></div>
+        <div class="relative z-10 text-center">
+            <h1 class="text-6xl font-thin tracking-tighter mb-4">CHRONOS <span class="text-neon">NEXUS</span></h1>
+            <p class="text-gray-400 text-lg uppercase tracking-[0.3em]">Mastering the art of time</p>
+        </div>
+    </section>
+
+    <!-- Catalog Preview -->
+    <div class="p-10">
+        <h2 class="text-3xl mb-8 border-l-4 border-cyan-500 pl-4">Featured Collections</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Product Card 1 -->
+            <div class="glass-morphism p-6 hover:border-cyan-500/50 transition-all duration-500 cursor-pointer">
+                <div class="h-64 flex items-center justify-center bg-black/20 rounded-lg mb-4 text-gray-600">3D Model View</div>
+                <h3 class="text-xl font-light">Ethereal Tourbillon</h3>
+                <p class="text-neon text-sm uppercase tracking-widest">Automatic</p>
+                <div class="mt-4 flex justify-between items-center">
+                    <span class="text-2xl font-bold">$12,500</span>
+                    <button class="bg-cyan-500/10 border border-cyan-500 px-4 py-2 hover:bg-cyan-500 transition-colors">View</button>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="glass-morphism p-6 hover:border-cyan-500/50 transition-all duration-500 cursor-pointer">
+                <div class="h-64 flex items-center justify-center bg-black/20 rounded-lg mb-4 text-gray-600">3D Model View</div>
+                <h3 class="text-xl font-light">Titanium Diver</h3>
+                <p class="text-neon text-sm uppercase tracking-widest">Quartz</p>
+                <div class="mt-4 flex justify-between items-center">
+                    <span class="text-2xl font-bold">$4,200</span>
+                    <button class="bg-cyan-500/10 border border-cyan-500 px-4 py-2 hover:bg-cyan-500 transition-colors">View</button>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="glass-morphism p-6 hover:border-cyan-500/50 transition-all duration-500 cursor-pointer">
+                <div class="h-64 flex items-center justify-center bg-black/20 rounded-lg mb-4 text-gray-600">3D Model View</div>
+                <h3 class="text-xl font-light">Midnight Chrono</h3>
+                <p class="text-neon text-sm uppercase tracking-widest">Manual</p>
+                <div class="mt-4 flex justify-between items-center">
+                    <span class="text-2xl font-bold">$8,900</span>
+                    <button class="bg-cyan-500/10 border border-cyan-500 px-4 py-2 hover:bg-cyan-500 transition-colors">View</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
